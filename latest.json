@@ -502,8 +502,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-11-28T16:20:55+00:00",
+  "signed_at": "2026-11-29T19:18:27+00:00",
   "beta": [
+    {
+      "seq": 54,
+      "title": "Collections: library and album, cover from a link, version 2.1.23",
+      "summary": "Antique books now stand on wooden shelves with their covers, coins sit in the round wells of a velvet tray; a cover can come from a link to the web page of the piece.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r54/money-manager-r54.zip",
+      "size": 9047669,
+      "sha256": "cbbfef2cb40ba5a2600eda74221c7f5321304ef241751ffa57fb1fe0d99f3c9a",
+      "published_at": "2026-11-29T19:18:24+00:00",
+      "release_id": 462599983,
+      "source_filename": "release-2.1.23.zip",
+      "version": "2.1.23",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r54/manifest-r54.json",
+        "sha256": "38af145f875ee2afcb7d436e1919e77f14a5bcb0613f07c2c9ba953c69a3de8a",
+        "size": 169100,
+        "files": 776,
+        "pack_size": 405675
+      }
+    },
     {
       "seq": 53,
       "title": "Bills: link transactions, what comes next; card settlements on the calendar, version 2.1.20",
@@ -524,5 +543,5 @@
       }
     }
   ],
-  "signature": "h/y0aR53jgk4y9SIZ0p5Bm2kYswIxHlxOUNqbItJOH/CHlEmoAZD3+QFPstin3F4cbAYvjRRyr341zHDk+mbAg=="
+  "signature": "L1WfRsSYAb+OUAXo7HU6Fdaz8aP39h7IQE1Vo2gv3TSADaA9VWrVrn8hj6EkCZTcK+VdSmIvyeylCxC8ZTygCA=="
 }
