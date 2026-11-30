@@ -502,8 +502,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-11-30T10:36:44+00:00",
+  "signed_at": "2026-11-30T10:51:45+00:00",
   "beta": [
+    {
+      "seq": 56,
+      "title": "Developer console: publish always open, version 2.1.26",
+      "summary": "The publish box is always open and fills the height of the console; only the list of What's new slides is folded.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r56/money-manager-r56.zip",
+      "size": 9071589,
+      "sha256": "45ee187377ccc91a660fe001243f99a76025ba58f1c3dea10c03686a9a128225",
+      "published_at": "2026-11-30T10:51:40+00:00",
+      "release_id": 463236501,
+      "source_filename": "release-2.1.26.zip",
+      "version": "2.1.26",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r56/manifest-r56.json",
+        "sha256": "ad4952a75884db5fe0e7648c205de0f03362da71595c18a0cdad628cd7cf7b59",
+        "size": 172506,
+        "files": 777,
+        "pack_size": 379775
+      }
+    },
     {
       "seq": 55,
       "title": "Companies, projects, inbox and many fixes, version 2.1.24",
@@ -562,5 +581,5 @@
       }
     }
   ],
-  "signature": "arhYj58hYLUI9kHiVR+peN3EiNBhiKQbX5C/TRjoHVf8q2fGI7d7RBPukaLhOPKkK0tWOJqGsiB7giq+1aTsAg=="
+  "signature": "V87ZzfApCmHjXdoepP1J8b0olSNpM2RBqRqxZba7pQMljLzr6ck9EnZDMBF/8WaJAjEBuzwdb2RmHPf73VEICw=="
 }
