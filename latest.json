@@ -502,8 +502,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-11-29T19:18:27+00:00",
+  "signed_at": "2026-11-30T10:36:44+00:00",
   "beta": [
+    {
+      "seq": 55,
+      "title": "Companies, projects, inbox and many fixes, version 2.1.24",
+      "summary": "Companies get their fundamentals, inherited shares and a choice to count them in the total; projects can be closed and reopened; the developer inbox has its own page; transactions can be ordered by when they were saved; receipts show every discount; net worth uses a log scale and its estimate is fixed.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r55/money-manager-r55.zip",
+      "size": 9069695,
+      "sha256": "814bfa318cc613dc3d558b9f8fcb0aac68a21cb39be855abb4e5eb42d259eec0",
+      "published_at": "2026-11-30T10:36:38+00:00",
+      "release_id": 463220077,
+      "source_filename": "release-2.1.24.zip",
+      "version": "2.1.24",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r55/manifest-r55.json",
+        "sha256": "86eea0b5a18be197b613d02361dc0688b99d648a9613f08749b3b52617b42edb",
+        "size": 171660,
+        "files": 777,
+        "pack_size": 589136
+      }
+    },
     {
       "seq": 54,
       "title": "Collections: library and album, cover from a link, version 2.1.23",
@@ -543,5 +562,5 @@
       }
     }
   ],
-  "signature": "L1WfRsSYAb+OUAXo7HU6Fdaz8aP39h7IQE1Vo2gv3TSADaA9VWrVrn8hj6EkCZTcK+VdSmIvyeylCxC8ZTygCA=="
+  "signature": "arhYj58hYLUI9kHiVR+peN3EiNBhiKQbX5C/TRjoHVf8q2fGI7d7RBPukaLhOPKkK0tWOJqGsiB7giq+1aTsAg=="
 }
