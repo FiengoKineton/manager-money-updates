@@ -502,8 +502,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-11-30T10:51:45+00:00",
+  "signed_at": "2026-12-01T14:16:38+00:00",
   "beta": [
+    {
+      "seq": 57,
+      "title": "Debts: top-up shortcut and It went down, version 2.1.32",
+      "summary": "Each debt has a Top-up button on its card: borrowed more, or it went down (a part forgiven, a discount, a correction). A reduction lowers what is still owed and the total, is not counted as paid back, stays in the history and can be removed. The add form in the Top-ups tab is folded.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r57/money-manager-r57.zip",
+      "size": 9086554,
+      "sha256": "db48ad7f49e7422080194ba56ede50968054f2ffd97f251951bb49633d999042",
+      "published_at": "2026-12-01T14:16:33+00:00",
+      "release_id": 464882340,
+      "source_filename": "release-2.1.32.zip",
+      "version": "2.1.32",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r57/manifest-r57.json",
+        "sha256": "ab7b0fcc68415b6c87f4bb22101b87fbe3f17d9383004b3947147cf7ecd13a57",
+        "size": 176354,
+        "files": 777,
+        "pack_size": 568865
+      }
+    },
     {
       "seq": 56,
       "title": "Developer console: publish always open, version 2.1.26",
@@ -581,5 +600,5 @@
       }
     }
   ],
-  "signature": "V87ZzfApCmHjXdoepP1J8b0olSNpM2RBqRqxZba7pQMljLzr6ck9EnZDMBF/8WaJAjEBuzwdb2RmHPf73VEICw=="
+  "signature": "NjV8lUv4Ripp6AWtNoavd8jVGXgRLXBQ8r0cFqUL/8AF65XSG6upug1EWUB5wNLHVtTe7WsYAL747FGKELH8Bw=="
 }
