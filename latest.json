@@ -502,8 +502,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-01T14:16:38+00:00",
+  "signed_at": "2026-12-01T19:42:44+00:00",
   "beta": [
+    {
+      "seq": 58,
+      "title": "A better Brain and useful answers on the 1st, version 2.1.38",
+      "summary": "The intent model understands 'usually', 'more than', 'going up' and subscriptions; early in the month the assistant also tells you last month.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r58/money-manager-r58.zip",
+      "size": 9305448,
+      "sha256": "9db720ebd45a2c6f0e735637f95e05a397f46befbece2c580204b624d0a0cae9",
+      "published_at": "2026-12-01T19:42:40+00:00",
+      "release_id": 465330964,
+      "source_filename": "release-2.1.38.zip",
+      "version": "2.1.38",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r58/manifest-r58.json",
+        "sha256": "6525802af2e4f65aaa2abf3fe0f33f712432a69be0c24d2f58245820353b1508",
+        "size": 182343,
+        "files": 789,
+        "pack_size": 713348
+      }
+    },
     {
       "seq": 57,
       "title": "Debts: top-up shortcut and It went down, version 2.1.32",
@@ -600,5 +619,5 @@
       }
     }
   ],
-  "signature": "NjV8lUv4Ripp6AWtNoavd8jVGXgRLXBQ8r0cFqUL/8AF65XSG6upug1EWUB5wNLHVtTe7WsYAL747FGKELH8Bw=="
+  "signature": "I17jG4znZ3dARB28LdfRK4Ij0Mle9j4VIQfQKVvlHiZ9fxPa/9yt72EktgZmsSXXc4Bf516xgdymmyBuw7FDDQ=="
 }
