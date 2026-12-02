@@ -502,8 +502,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-01T19:42:44+00:00",
+  "signed_at": "2026-12-02T12:05:54+00:00",
   "beta": [
+    {
+      "seq": 59,
+      "title": "Projects: paid by others in 'Where the money goes', who pays an expected cost, version 2.1.46",
+      "summary": "What others paid or will pay shows in the project's groups in its own colour; an expected cost can say a parent pays it.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r59/money-manager-r59.zip",
+      "size": 9349277,
+      "sha256": "89a197f151b9c9a19c1fd756f20a14737d6e1f081b97533eec6ab825e1dc7c87",
+      "published_at": "2026-12-02T12:05:48+00:00",
+      "release_id": 466247026,
+      "source_filename": "release-2.1.46.zip",
+      "version": "2.1.46",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r59/manifest-r59.json",
+        "sha256": "204640e8ce3d69f2bec7f25349568c7ac6a220f2e39eedf746ac2c57defbc753",
+        "size": 188462,
+        "files": 795,
+        "pack_size": 543542
+      }
+    },
     {
       "seq": 58,
       "title": "A better Brain and useful answers on the 1st, version 2.1.38",
@@ -619,5 +638,5 @@
       }
     }
   ],
-  "signature": "I17jG4znZ3dARB28LdfRK4Ij0Mle9j4VIQfQKVvlHiZ9fxPa/9yt72EktgZmsSXXc4Bf516xgdymmyBuw7FDDQ=="
+  "signature": "R0zZfFFKl439a2dJzRnXzUngsGOZ+nKgUFBBhSSnmDkWz4+1qo+Qs58ZaCThlv4XcBUIWH7ld2xru3iAZ7/IDw=="
 }
