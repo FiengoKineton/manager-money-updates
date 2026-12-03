@@ -1,6 +1,146 @@
 {
   "releases": [
     {
+      "seq": 59,
+      "title": "Projects: paid by others in 'Where the money goes', who pays an expected cost, version 2.1.46",
+      "summary": "What others paid or will pay shows in the project's groups in its own colour; an expected cost can say a parent pays it.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r59/money-manager-r59.zip",
+      "size": 9349277,
+      "sha256": "89a197f151b9c9a19c1fd756f20a14737d6e1f081b97533eec6ab825e1dc7c87",
+      "published_at": "2026-12-02T12:05:48+00:00",
+      "release_id": 466247026,
+      "source_filename": "release-2.1.46.zip",
+      "version": "2.1.46",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r59/manifest-r59.json",
+        "sha256": "204640e8ce3d69f2bec7f25349568c7ac6a220f2e39eedf746ac2c57defbc753",
+        "size": 188462,
+        "files": 795,
+        "pack_size": 543542
+      },
+      "promoted_at": "2026-12-03T12:43:05+00:00"
+    },
+    {
+      "seq": 58,
+      "title": "A better Brain and useful answers on the 1st, version 2.1.38",
+      "summary": "The intent model understands 'usually', 'more than', 'going up' and subscriptions; early in the month the assistant also tells you last month.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r58/money-manager-r58.zip",
+      "size": 9305448,
+      "sha256": "9db720ebd45a2c6f0e735637f95e05a397f46befbece2c580204b624d0a0cae9",
+      "published_at": "2026-12-01T19:42:40+00:00",
+      "release_id": 465330964,
+      "source_filename": "release-2.1.38.zip",
+      "version": "2.1.38",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r58/manifest-r58.json",
+        "sha256": "6525802af2e4f65aaa2abf3fe0f33f712432a69be0c24d2f58245820353b1508",
+        "size": 182343,
+        "files": 789,
+        "pack_size": 713348
+      },
+      "promoted_at": "2026-12-03T12:43:05+00:00"
+    },
+    {
+      "seq": 57,
+      "title": "Debts: top-up shortcut and It went down, version 2.1.32",
+      "summary": "Each debt has a Top-up button on its card: borrowed more, or it went down (a part forgiven, a discount, a correction). A reduction lowers what is still owed and the total, is not counted as paid back, stays in the history and can be removed. The add form in the Top-ups tab is folded.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r57/money-manager-r57.zip",
+      "size": 9086554,
+      "sha256": "db48ad7f49e7422080194ba56ede50968054f2ffd97f251951bb49633d999042",
+      "published_at": "2026-12-01T14:16:33+00:00",
+      "release_id": 464882340,
+      "source_filename": "release-2.1.32.zip",
+      "version": "2.1.32",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r57/manifest-r57.json",
+        "sha256": "ab7b0fcc68415b6c87f4bb22101b87fbe3f17d9383004b3947147cf7ecd13a57",
+        "size": 176354,
+        "files": 777,
+        "pack_size": 568865
+      },
+      "promoted_at": "2026-12-03T12:43:05+00:00"
+    },
+    {
+      "seq": 56,
+      "title": "Developer console: publish always open, version 2.1.26",
+      "summary": "The publish box is always open and fills the height of the console; only the list of What's new slides is folded.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r56/money-manager-r56.zip",
+      "size": 9071589,
+      "sha256": "45ee187377ccc91a660fe001243f99a76025ba58f1c3dea10c03686a9a128225",
+      "published_at": "2026-11-30T10:51:40+00:00",
+      "release_id": 463236501,
+      "source_filename": "release-2.1.26.zip",
+      "version": "2.1.26",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r56/manifest-r56.json",
+        "sha256": "ad4952a75884db5fe0e7648c205de0f03362da71595c18a0cdad628cd7cf7b59",
+        "size": 172506,
+        "files": 777,
+        "pack_size": 379775
+      },
+      "promoted_at": "2026-12-03T12:43:05+00:00"
+    },
+    {
+      "seq": 55,
+      "title": "Companies, projects, inbox and many fixes, version 2.1.24",
+      "summary": "Companies get their fundamentals, inherited shares and a choice to count them in the total; projects can be closed and reopened; the developer inbox has its own page; transactions can be ordered by when they were saved; receipts show every discount; net worth uses a log scale and its estimate is fixed.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r55/money-manager-r55.zip",
+      "size": 9069695,
+      "sha256": "814bfa318cc613dc3d558b9f8fcb0aac68a21cb39be855abb4e5eb42d259eec0",
+      "published_at": "2026-11-30T10:36:38+00:00",
+      "release_id": 463220077,
+      "source_filename": "release-2.1.24.zip",
+      "version": "2.1.24",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r55/manifest-r55.json",
+        "sha256": "86eea0b5a18be197b613d02361dc0688b99d648a9613f08749b3b52617b42edb",
+        "size": 171660,
+        "files": 777,
+        "pack_size": 589136
+      },
+      "promoted_at": "2026-12-03T12:43:05+00:00"
+    },
+    {
+      "seq": 54,
+      "title": "Collections: library and album, cover from a link, version 2.1.23",
+      "summary": "Antique books now stand on wooden shelves with their covers, coins sit in the round wells of a velvet tray; a cover can come from a link to the web page of the piece.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r54/money-manager-r54.zip",
+      "size": 9047669,
+      "sha256": "cbbfef2cb40ba5a2600eda74221c7f5321304ef241751ffa57fb1fe0d99f3c9a",
+      "published_at": "2026-11-29T19:18:24+00:00",
+      "release_id": 462599983,
+      "source_filename": "release-2.1.23.zip",
+      "version": "2.1.23",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r54/manifest-r54.json",
+        "sha256": "38af145f875ee2afcb7d436e1919e77f14a5bcb0613f07c2c9ba953c69a3de8a",
+        "size": 169100,
+        "files": 776,
+        "pack_size": 405675
+      },
+      "promoted_at": "2026-12-03T12:43:05+00:00"
+    },
+    {
+      "seq": 53,
+      "title": "Bills: link transactions, what comes next; card settlements on the calendar, version 2.1.20",
+      "summary": "A transaction can be linked to a bill's history; Bills to check also lists the next payment of every bill; the calendar shows the credit card settlements of the card ledger, the coming ones and the ones paid.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r53/money-manager-r53.zip",
+      "size": 9017035,
+      "sha256": "a671e1810485553ce439638a9feeb7a0df63454c1b20bb569542968a24d2150e",
+      "published_at": "2026-11-28T16:20:52+00:00",
+      "release_id": 461688561,
+      "source_filename": "release-2.1.20.zip",
+      "version": "2.1.20",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r53/manifest-r53.json",
+        "sha256": "91cbe031de8fc24523d1142d512b35fc73db45d03a9cc182574c30a4dfbd9f6d",
+        "size": 165674,
+        "files": 771,
+        "pack_size": 607788
+      },
+      "promoted_at": "2026-12-03T12:43:05+00:00"
+    },
+    {
       "seq": 52,
       "title": "Advances bigger than the payslip, version 2.1.14",
       "summary": "An advance can now be more than the next payslip: the part over it becomes a debt to the company (added to the one you already have, if any) or comes off the payslips after.",
@@ -359,284 +499,11 @@
         "pack_size": 383953
       },
       "promoted_at": "2026-11-28T08:10:54+00:00"
-    },
-    {
-      "seq": 34,
-      "title": "Refunds to any account or as a buono sconto, version 1.7.9",
-      "summary": "A refund can now come back to any of your accounts, or as a buono sconto to spend later: the amount goes on the shop's voucher (or a new one), with no money moving now. Unspent vouchers count in net worth. Also in this package: everything since 1.5.2.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r34/money-manager-r34.zip",
-      "size": 8716419,
-      "sha256": "5b5fb9d7de493dc8210d114b2b7d1e59c4d457db874bcbd9ffa2114d1226d8e3",
-      "published_at": "2026-11-11T10:58:24+00:00",
-      "release_id": 441571108,
-      "source_filename": "release-1.7.9.zip",
-      "version": "1.7.9",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r34/manifest-r34.json",
-        "sha256": "79d1cd4122a1fe910935d7fb58f81c2c85ae04ed143ad2ef8cfe711708a808f0",
-        "size": 117190,
-        "files": 752,
-        "pack_size": 267378
-      },
-      "promoted_at": "2026-11-28T08:10:54+00:00"
-    },
-    {
-      "seq": 33,
-      "title": "Editing a bill keeps today's payment, salary advances shown everywhere, version 1.7.8",
-      "summary": "Saving a bill or salary deleted its open payment in Pending without making it again, so a bill due today vanished and Next jumped to the following one. Fixed, and a payment lost this way comes back once. A salary advance now lowers the coming payslip everywhere: Pending, the forecasts, Transactions and Salaries. Also in this package: everything since 1.5.2.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r33/money-manager-r33.zip",
-      "size": 8707786,
-      "sha256": "5bd823c023ebba910afe883f3bd114ea454821df6bc8259eea53ddb8521d85b1",
-      "published_at": "2026-11-06T11:07:56+00:00",
-      "release_id": 436402347,
-      "source_filename": "release-1.7.8.zip",
-      "version": "1.7.8",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r33/manifest-r33.json",
-        "sha256": "f6d280ac30b662303415b26bb2f3b4307b288292ddb76f39971f505af025782a",
-        "size": 116703,
-        "files": 752,
-        "pack_size": 347020
-      },
-      "promoted_at": "2026-11-10T12:49:07+00:00"
-    },
-    {
-      "seq": 32,
-      "title": "Parent support rules keep their past months, version 1.7.6",
-      "summary": "Changing the amount of a monthly Parent support rule, pausing it or deleting it no longer rewrites or removes the months already gone: they are saved as entries with the amount they had, and only the coming months follow the change. Also in this package: everything since 1.5.2.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r32/money-manager-r32.zip",
-      "size": 8700197,
-      "sha256": "6bdbdd50d2b0e652dd7f0c8778fddbea74001a71139af60615ece468e27dd086",
-      "published_at": "2026-11-04T10:49:45+00:00",
-      "release_id": 433798557,
-      "source_filename": "release-1.7.6.zip",
-      "version": "1.7.6",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r32/manifest-r32.json",
-        "sha256": "d4216f4eb17fdd5ff6c0efbd0b494b1e3df981dbd4c710031feec1f6e13717e6",
-        "size": 114730,
-        "files": 752,
-        "pack_size": 367337
-      },
-      "promoted_at": "2026-11-10T12:49:07+00:00"
-    },
-    {
-      "seq": 31,
-      "title": "Salary page with company logo and benefits, version 1.7.2",
-      "summary": "Salaries: a bigger salary card with the company's logo and website, a Benefits box for what the company pays for you, and To check next to Insights and Raises. The salary's logo shows on its transactions. The top-bar button next to Home opens the accounts (or the account picked), the renamed All Conti shows its name in the top bar, and the New recurring rule pop-up no longer has an empty half. Also in this package: everything since 1.5.2.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r31/money-manager-r31.zip",
-      "size": 8660608,
-      "sha256": "eead73cb335b4508db673c10712b3dddb914cdaeb7b6825ec8c938fa95d6e90e",
-      "published_at": "2026-11-02T09:37:18+00:00",
-      "release_id": 431278178,
-      "source_filename": "release-1.7.2.zip",
-      "version": "1.7.2",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r31/manifest-r31.json",
-        "sha256": "e6294ebea8bca2629bda5c48a6441e6a9d744faab9538b6d8973c5305cec6bb0",
-        "size": 111228,
-        "files": 748,
-        "pack_size": 376822
-      },
-      "promoted_at": "2026-11-10T12:49:07+00:00"
-    },
-    {
-      "seq": 30,
-      "title": "Export transactions to PDF, IVA button visible everywhere, version 1.7.1",
-      "summary": "Transactions → Export makes a PDF of a period (this year by default) for all or some accounts: every log month by month, each account's balance at the start and end of every month, and a summary with charts. The IVA button no longer leaves an empty gap in amounts in pop-ups and in the side panel. A narrow top bar now keeps the two balances and hides Investments. Also in this package: everything since 1.5.2.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r30/money-manager-r30.zip",
-      "size": 8645836,
-      "sha256": "5fb101a8946f5f51bf36aff34ccafbc88a57f1472b397ec1dcb8709ff4020af0",
-      "published_at": "2026-10-31T14:56:04+00:00",
-      "release_id": 430000254,
-      "source_filename": "release-1.7.1.zip",
-      "version": "1.7.1",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r30/manifest-r30.json",
-        "sha256": "3113387e4018311db39e72dd775073917fcf2a54eb3947e12394c3329591b994",
-        "size": 109425,
-        "files": 747,
-        "pack_size": 300391
-      }
-    },
-    {
-      "seq": 29,
-      "title": "Salary advances, currency in quick add and new categories everywhere, version 1.7.0",
-      "summary": "Ask for an advance (anticipo) on a salary from the Recurring page: the money arrives today and the payslip brings only what is left, or pay it back in instalments as a linked debt. In the quick New dialog the amount stays next to the currency sign, and the sign picks one of your saved currencies. \"+ New category\" is now at the top of every category list. Also in this package: everything since 1.5.2.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r29/money-manager-r29.zip",
-      "size": 8634180,
-      "sha256": "ccacb4de503c7602b04bd33d68c68e7821f9cbdbce8c1fa80f0e11a6d961de82",
-      "published_at": "2026-10-30T09:57:03+00:00",
-      "release_id": 428872652,
-      "source_filename": "release-1.7.0.zip",
-      "version": "1.7.0",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r29/manifest-r29.json",
-        "sha256": "0a580c721517b79d485829617fff0044ee7ad5ba26899d81250d98c0d3b5dee4",
-        "size": 107832,
-        "files": 746,
-        "pack_size": 427316
-      },
-      "promoted_at": "2026-10-30T09:59:06+00:00"
-    },
-    {
-      "seq": 28,
-      "title": "IVA kept on receipts, shared bills and Bollette, version 1.6.9",
-      "summary": "When the IVA button adds IVA to an amount, the rate is now saved with it and shown: on the expense receipt, on the shared bill and on Bollette payments. The IVA button no longer covers the big amount on New expense. Also in this package: everything since 1.5.2.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r28/money-manager-r28.zip",
-      "size": 8609921,
-      "sha256": "48a7811ae1758200bd468f0ecd72afda214d9345c8b54eb2c8d47ee2171fe261",
-      "published_at": "2026-10-28T19:21:52+00:00",
-      "release_id": 427094282,
-      "source_filename": "release-1.6.9.zip",
-      "version": "1.6.9",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r28/manifest-r28.json",
-        "sha256": "17adbb2f0a3eacd91677e0561d2b473371ab927ec37b71905cb9e71679726270",
-        "size": 105714,
-        "files": 744,
-        "pack_size": 436692
-      },
-      "promoted_at": "2026-10-28T19:22:06+00:00"
     }
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-02T12:05:54+00:00",
-  "beta": [
-    {
-      "seq": 59,
-      "title": "Projects: paid by others in 'Where the money goes', who pays an expected cost, version 2.1.46",
-      "summary": "What others paid or will pay shows in the project's groups in its own colour; an expected cost can say a parent pays it.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r59/money-manager-r59.zip",
-      "size": 9349277,
-      "sha256": "89a197f151b9c9a19c1fd756f20a14737d6e1f081b97533eec6ab825e1dc7c87",
-      "published_at": "2026-12-02T12:05:48+00:00",
-      "release_id": 466247026,
-      "source_filename": "release-2.1.46.zip",
-      "version": "2.1.46",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r59/manifest-r59.json",
-        "sha256": "204640e8ce3d69f2bec7f25349568c7ac6a220f2e39eedf746ac2c57defbc753",
-        "size": 188462,
-        "files": 795,
-        "pack_size": 543542
-      }
-    },
-    {
-      "seq": 58,
-      "title": "A better Brain and useful answers on the 1st, version 2.1.38",
-      "summary": "The intent model understands 'usually', 'more than', 'going up' and subscriptions; early in the month the assistant also tells you last month.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r58/money-manager-r58.zip",
-      "size": 9305448,
-      "sha256": "9db720ebd45a2c6f0e735637f95e05a397f46befbece2c580204b624d0a0cae9",
-      "published_at": "2026-12-01T19:42:40+00:00",
-      "release_id": 465330964,
-      "source_filename": "release-2.1.38.zip",
-      "version": "2.1.38",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r58/manifest-r58.json",
-        "sha256": "6525802af2e4f65aaa2abf3fe0f33f712432a69be0c24d2f58245820353b1508",
-        "size": 182343,
-        "files": 789,
-        "pack_size": 713348
-      }
-    },
-    {
-      "seq": 57,
-      "title": "Debts: top-up shortcut and It went down, version 2.1.32",
-      "summary": "Each debt has a Top-up button on its card: borrowed more, or it went down (a part forgiven, a discount, a correction). A reduction lowers what is still owed and the total, is not counted as paid back, stays in the history and can be removed. The add form in the Top-ups tab is folded.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r57/money-manager-r57.zip",
-      "size": 9086554,
-      "sha256": "db48ad7f49e7422080194ba56ede50968054f2ffd97f251951bb49633d999042",
-      "published_at": "2026-12-01T14:16:33+00:00",
-      "release_id": 464882340,
-      "source_filename": "release-2.1.32.zip",
-      "version": "2.1.32",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r57/manifest-r57.json",
-        "sha256": "ab7b0fcc68415b6c87f4bb22101b87fbe3f17d9383004b3947147cf7ecd13a57",
-        "size": 176354,
-        "files": 777,
-        "pack_size": 568865
-      }
-    },
-    {
-      "seq": 56,
-      "title": "Developer console: publish always open, version 2.1.26",
-      "summary": "The publish box is always open and fills the height of the console; only the list of What's new slides is folded.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r56/money-manager-r56.zip",
-      "size": 9071589,
-      "sha256": "45ee187377ccc91a660fe001243f99a76025ba58f1c3dea10c03686a9a128225",
-      "published_at": "2026-11-30T10:51:40+00:00",
-      "release_id": 463236501,
-      "source_filename": "release-2.1.26.zip",
-      "version": "2.1.26",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r56/manifest-r56.json",
-        "sha256": "ad4952a75884db5fe0e7648c205de0f03362da71595c18a0cdad628cd7cf7b59",
-        "size": 172506,
-        "files": 777,
-        "pack_size": 379775
-      }
-    },
-    {
-      "seq": 55,
-      "title": "Companies, projects, inbox and many fixes, version 2.1.24",
-      "summary": "Companies get their fundamentals, inherited shares and a choice to count them in the total; projects can be closed and reopened; the developer inbox has its own page; transactions can be ordered by when they were saved; receipts show every discount; net worth uses a log scale and its estimate is fixed.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r55/money-manager-r55.zip",
-      "size": 9069695,
-      "sha256": "814bfa318cc613dc3d558b9f8fcb0aac68a21cb39be855abb4e5eb42d259eec0",
-      "published_at": "2026-11-30T10:36:38+00:00",
-      "release_id": 463220077,
-      "source_filename": "release-2.1.24.zip",
-      "version": "2.1.24",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r55/manifest-r55.json",
-        "sha256": "86eea0b5a18be197b613d02361dc0688b99d648a9613f08749b3b52617b42edb",
-        "size": 171660,
-        "files": 777,
-        "pack_size": 589136
-      }
-    },
-    {
-      "seq": 54,
-      "title": "Collections: library and album, cover from a link, version 2.1.23",
-      "summary": "Antique books now stand on wooden shelves with their covers, coins sit in the round wells of a velvet tray; a cover can come from a link to the web page of the piece.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r54/money-manager-r54.zip",
-      "size": 9047669,
-      "sha256": "cbbfef2cb40ba5a2600eda74221c7f5321304ef241751ffa57fb1fe0d99f3c9a",
-      "published_at": "2026-11-29T19:18:24+00:00",
-      "release_id": 462599983,
-      "source_filename": "release-2.1.23.zip",
-      "version": "2.1.23",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r54/manifest-r54.json",
-        "sha256": "38af145f875ee2afcb7d436e1919e77f14a5bcb0613f07c2c9ba953c69a3de8a",
-        "size": 169100,
-        "files": 776,
-        "pack_size": 405675
-      }
-    },
-    {
-      "seq": 53,
-      "title": "Bills: link transactions, what comes next; card settlements on the calendar, version 2.1.20",
-      "summary": "A transaction can be linked to a bill's history; Bills to check also lists the next payment of every bill; the calendar shows the credit card settlements of the card ledger, the coming ones and the ones paid.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r53/money-manager-r53.zip",
-      "size": 9017035,
-      "sha256": "a671e1810485553ce439638a9feeb7a0df63454c1b20bb569542968a24d2150e",
-      "published_at": "2026-11-28T16:20:52+00:00",
-      "release_id": 461688561,
-      "source_filename": "release-2.1.20.zip",
-      "version": "2.1.20",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r53/manifest-r53.json",
-        "sha256": "91cbe031de8fc24523d1142d512b35fc73db45d03a9cc182574c30a4dfbd9f6d",
-        "size": 165674,
-        "files": 771,
-        "pack_size": 607788
-      }
-    }
-  ],
-  "signature": "R0zZfFFKl439a2dJzRnXzUngsGOZ+nKgUFBBhSSnmDkWz4+1qo+Qs58ZaCThlv4XcBUIWH7ld2xru3iAZ7/IDw=="
+  "signed_at": "2026-12-03T12:43:05+00:00",
+  "beta": [],
+  "signature": "NkEQ7LaAmJWJKTqhBdhZsQO8CddLdbkH4T2/LnlEt4SyyWblEqy0WZwjdJcRc0F0xt9xCpOo9QDz+PkQVzYuDQ=="
 }
