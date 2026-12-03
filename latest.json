@@ -503,7 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-03T12:43:05+00:00",
-  "beta": [],
-  "signature": "NkEQ7LaAmJWJKTqhBdhZsQO8CddLdbkH4T2/LnlEt4SyyWblEqy0WZwjdJcRc0F0xt9xCpOo9QDz+PkQVzYuDQ=="
+  "signed_at": "2026-12-03T20:06:11+00:00",
+  "beta": [
+    {
+      "seq": 60,
+      "title": "Publishing survives a slow connection, version 2.1.49",
+      "summary": "Uploading a release waits longer on a slow connection, and a release left half made by a time-out is picked up by publishing again with the same number.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r60/money-manager-r60.zip",
+      "size": 9354867,
+      "sha256": "12082b532ae49a0c5176d56aeb7bfedf085c18cd35a06fb74b2034350c963e93",
+      "published_at": "2026-12-03T20:06:07+00:00",
+      "release_id": 467579120,
+      "source_filename": "release-2.1.49.zip",
+      "version": "2.1.49",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r60/manifest-r60.json",
+        "sha256": "b2c4fb162dcf10a43843cf66c9d7d9e941ded01c8f3d61561fcb31e9967b6396",
+        "size": 189900,
+        "files": 795,
+        "pack_size": 429523
+      }
+    }
+  ],
+  "signature": "AI/2o0LQOr/3+/yGonBRfem2NaV1Z44XdV7Uja95D4poOF9MEgxAZEcoOfyiZXrKoYzdPfyV++MJQOCz+tT3BA=="
 }
