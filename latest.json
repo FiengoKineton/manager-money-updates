@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-04T12:03:28+00:00",
+  "signed_at": "2026-12-04T21:02:50+00:00",
   "beta": [
+    {
+      "seq": 62,
+      "title": "Shopping list: a real PDF and 'Save it for later', version 2.1.58",
+      "summary": "The shopping list downloads as a PDF made by the app, with text you can copy and links you can click; items can be saved for later, out of the totals, and put back in their group.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r62/money-manager-r62.zip",
+      "size": 9406689,
+      "sha256": "95b582beca66c37892b5eab262d428fbd8c8f73d7634885f2f1a212c97e342fc",
+      "published_at": "2026-12-04T21:02:47+00:00",
+      "release_id": 469713402,
+      "source_filename": "release-2.1.58.zip",
+      "version": "2.1.58",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r62/manifest-r62.json",
+        "sha256": "8c00f7e67b02b7fdcba633dd9c8867c7daa62ad5ebcb1366d35f2e5a9b41a39b",
+        "size": 197942,
+        "files": 802,
+        "pack_size": 423906
+      }
+    },
     {
       "seq": 61,
       "title": "The key to your data is never overwritten, version 2.1.56",
@@ -544,5 +563,5 @@
       }
     }
   ],
-  "signature": "g3ZlDa/IwD1YPOkwJkoxftVD6Kq/D6AZUnoXMyuxRxzYpcpMC/Ylx9vdiGeN12+logiDBI4cbcNuI6qxFod9CA=="
+  "signature": "0UQJz7WXESbcCLhwTklf/1hGzbh99bPud0WCUwx2g19T4POcrDywYZl6242lEvr4z+joSNqOmC/tpUJmHoxODA=="
 }
