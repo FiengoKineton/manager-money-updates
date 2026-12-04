@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-03T20:06:11+00:00",
+  "signed_at": "2026-12-04T12:03:28+00:00",
   "beta": [
+    {
+      "seq": 61,
+      "title": "The key to your data is never overwritten, version 2.1.56",
+      "summary": "If the security file cannot be read for a moment, the app tries again and never replaces it with an empty one.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r61/money-manager-r61.zip",
+      "size": 9388964,
+      "sha256": "12ce9d5853d45f8cd8f0ca2a42097a54cb5a38ab8d6e25c41b8c7c2b4b37de10",
+      "published_at": "2026-12-04T12:03:19+00:00",
+      "release_id": 469105686,
+      "source_filename": "release-2.1.56.zip",
+      "version": "2.1.56",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r61/manifest-r61.json",
+        "sha256": "80660d6400da3134ae7b0ae3e4bc418a7898b637767db611395da7b39c8cf869",
+        "size": 195466,
+        "files": 798,
+        "pack_size": 533400
+      }
+    },
     {
       "seq": 60,
       "title": "Publishing survives a slow connection, version 2.1.49",
@@ -525,5 +544,5 @@
       }
     }
   ],
-  "signature": "AI/2o0LQOr/3+/yGonBRfem2NaV1Z44XdV7Uja95D4poOF9MEgxAZEcoOfyiZXrKoYzdPfyV++MJQOCz+tT3BA=="
+  "signature": "g3ZlDa/IwD1YPOkwJkoxftVD6Kq/D6AZUnoXMyuxRxzYpcpMC/Ylx9vdiGeN12+logiDBI4cbcNuI6qxFod9CA=="
 }
