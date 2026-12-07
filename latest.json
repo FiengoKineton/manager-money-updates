@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-07T17:40:32+00:00",
+  "signed_at": "2026-12-07T20:41:23+00:00",
   "beta": [
+    {
+      "seq": 65,
+      "title": "Update records on each computer, one bar chart style, version 2.1.68",
+      "summary": "The records of installed updates and of the last automatic backup stay on each computer, so Git sync no longer commits them at every close; Bills, Savings goals, Pending, Transfers, Accounts, Investments, Meal vouchers and the weekday chart use the new bar charts.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r65/money-manager-r65.zip",
+      "size": 9482865,
+      "sha256": "3549bd03cbafb0e6299da2cfa58349a45b629aeb0eca6da4ead6bde571e0b077",
+      "published_at": "2026-12-07T20:41:19+00:00",
+      "release_id": 472862815,
+      "source_filename": "release-2.1.68.zip",
+      "version": "2.1.68",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r65/manifest-r65.json",
+        "sha256": "0a47ee549d412130fcaf6e23d67b580043e69be431e0653c2be88e5f260cc1b2",
+        "size": 209084,
+        "files": 808,
+        "pack_size": 523885
+      }
+    },
     {
       "seq": 64,
       "title": "Git sync settings stay on each computer, version 2.1.67",
@@ -601,5 +620,5 @@
       }
     }
   ],
-  "signature": "DEC63+89uPvmbAcdh0Q5La6x0IKQquN79cGr0+DOXOfv/CzbpnpD4jxGw3MKZIKFh+9mS0qijPL1KaKUBSC8Bw=="
+  "signature": "hKi9sdxyqxjYPpiBH8iwTg5XGrC+XmjGNdBSpPcLvE5b4RJJMoC269FNQfB841g5l5LPr0mu+ODH7spZuF4hBw=="
 }
