@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-07T10:32:41+00:00",
+  "signed_at": "2026-12-07T17:40:32+00:00",
   "beta": [
+    {
+      "seq": 64,
+      "title": "Git sync settings stay on each computer, version 2.1.67",
+      "summary": "The Git sync settings and log were kept inside the repository, so they would be copied to the other devices and clash at every sync: now each computer keeps its own, outside the repository.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r64/money-manager-r64.zip",
+      "size": 9463027,
+      "sha256": "9a1ce114693ccf94890363a2a4bcc16d9cb33aea1023ef1706019b3d99210720",
+      "published_at": "2026-12-07T17:40:25+00:00",
+      "release_id": 472673001,
+      "source_filename": "release-2.1.67.zip",
+      "version": "2.1.67",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r64/manifest-r64.json",
+        "sha256": "57c492f7c4b3a114eddf73724d07819715f1875cf1f355be83ac8463427a8aba",
+        "size": 207842,
+        "files": 807,
+        "pack_size": 551101
+      }
+    },
     {
       "seq": 63,
       "title": "Shopping list: priority, things bought together, a bin, an analysis and a phone page, version 2.1.59",
@@ -582,5 +601,5 @@
       }
     }
   ],
-  "signature": "M+P/65OWxIDh2X3JYO9xsgr8sLko8fZGbwKXmYMmtnv+1OSzy/YWbxzGJYw9ydMiiBxTJ1vrwHWzoJ5q4vhsBQ=="
+  "signature": "DEC63+89uPvmbAcdh0Q5La6x0IKQquN79cGr0+DOXOfv/CzbpnpD4jxGw3MKZIKFh+9mS0qijPL1KaKUBSC8Bw=="
 }
