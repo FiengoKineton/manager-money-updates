@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-04T21:02:50+00:00",
+  "signed_at": "2026-12-07T10:32:41+00:00",
   "beta": [
+    {
+      "seq": 63,
+      "title": "Shopping list: priority, things bought together, a bin, an analysis and a phone page, version 2.1.59",
+      "summary": "Items get a priority and things to buy with them; buying asks what to do with those and the alternatives; a bin keeps thrown items 30 days; a page analyses what was bought; the groups sit in boxes on the right; and the phone has its own shopping list. New bills ask the first bill due.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r63/money-manager-r63.zip",
+      "size": 9433129,
+      "sha256": "809a7147cc77bd0a0ef7b3e747db3c376d656d98abe274ded7959645fa1b3247",
+      "published_at": "2026-12-07T10:32:33+00:00",
+      "release_id": 472132087,
+      "source_filename": "release-2.1.59.zip",
+      "version": "2.1.59",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r63/manifest-r63.json",
+        "sha256": "98547522af0c94c6617b2e330c8b1a230f6b0924e0d4520293f09bd064e0307b",
+        "size": 201420,
+        "files": 806,
+        "pack_size": 467129
+      }
+    },
     {
       "seq": 62,
       "title": "Shopping list: a real PDF and 'Save it for later', version 2.1.58",
@@ -563,5 +582,5 @@
       }
     }
   ],
-  "signature": "0UQJz7WXESbcCLhwTklf/1hGzbh99bPud0WCUwx2g19T4POcrDywYZl6242lEvr4z+joSNqOmC/tpUJmHoxODA=="
+  "signature": "M+P/65OWxIDh2X3JYO9xsgr8sLko8fZGbwKXmYMmtnv+1OSzy/YWbxzGJYw9ydMiiBxTJ1vrwHWzoJ5q4vhsBQ=="
 }
