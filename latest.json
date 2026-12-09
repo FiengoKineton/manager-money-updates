@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-07T20:41:23+00:00",
+  "signed_at": "2026-12-09T19:44:44+00:00",
   "beta": [
+    {
+      "seq": 66,
+      "title": "Plan ahead counts salary advances; Analysis in tabs, version 2.1.75",
+      "summary": "The plan takes an advance off the payslip it comes from and no longer counts twice the instalments taken out of a salary; Analysis is now in tabs, Plan ahead first, with every other section one click away.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r66/money-manager-r66.zip",
+      "size": 9513114,
+      "sha256": "4f11ca9ddcf9541a5165f06984cdd53bc03b45305268fc05709ad132d90f1d75",
+      "published_at": "2026-12-09T19:44:40+00:00",
+      "release_id": 475728597,
+      "source_filename": "release-2.1.75.zip",
+      "version": "2.1.75",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r66/manifest-r66.json",
+        "sha256": "052dc095339b94b76b78bed2cc17b3e26d17aa2d9dc64e9441719aa0795f75c1",
+        "size": 213464,
+        "files": 810,
+        "pack_size": 642817
+      }
+    },
     {
       "seq": 65,
       "title": "Update records on each computer, one bar chart style, version 2.1.68",
@@ -620,5 +639,5 @@
       }
     }
   ],
-  "signature": "hKi9sdxyqxjYPpiBH8iwTg5XGrC+XmjGNdBSpPcLvE5b4RJJMoC269FNQfB841g5l5LPr0mu+ODH7spZuF4hBw=="
+  "signature": "PqjULcdjIRnwuZliKMdPpr4vr6YXMXBdHNzYtQpoxWaeD155V7hruqwOZlCjrOUaPJeawCn8STc1hV6X9FJ2CA=="
 }
