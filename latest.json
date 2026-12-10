@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-10T13:27:41+00:00",
+  "signed_at": "2026-12-10T18:08:22+00:00",
   "beta": [
+    {
+      "seq": 69,
+      "title": "Project types with condominium instalments, and fixes, version 2.1.91",
+      "summary": "Projects get a type: renovation (tax bonus, margin), condominium (yearly budget in instalments, final account and balance), event and moving. The meal voucher account charts show the vouchers credited, the phone form can mark a company refund, and Plan ahead counts project instalments.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r69/money-manager-r69.zip",
+      "size": 9841374,
+      "sha256": "5629f12b2521147560e3ca3ade34dd46b2fca7e644c36e56294c9f58581ba82b",
+      "published_at": "2026-12-10T18:08:18+00:00",
+      "release_id": 477090531,
+      "source_filename": "release-2.1.91.zip",
+      "version": "2.1.91",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r69/manifest-r69.json",
+        "sha256": "689492d483a3ad9421acc391babfcdcc7aa90f3e65596c3cf91f4f36aae68690",
+        "size": 232789,
+        "files": 837,
+        "pack_size": 926556
+      }
+    },
     {
       "seq": 68,
       "title": "Memories written as text, no doubles, version 2.1.86",
@@ -677,5 +696,5 @@
       }
     }
   ],
-  "signature": "svZUCHgtE6VU1h1LCTtgQJmRASw41MEc/7maYrSdnde4P14byT6ghl7otTQAeyF1tP/6BBt6RpNaiJdsXDe5Dw=="
+  "signature": "l3AEVdveBmnHxLJMECCsF69JK9npPiTxnQDGqUklFkZlPA5eV2Vz6l2uJMvHQmstSOWkcMYguycZqPsltEiZDA=="
 }
