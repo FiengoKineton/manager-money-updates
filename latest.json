@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-10T18:08:22+00:00",
+  "signed_at": "2026-12-10T23:30:01+00:00",
   "beta": [
+    {
+      "seq": 70,
+      "title": "Apps in the control centre, version 2.1.96",
+      "summary": "Sub-apps one click away, full voucher credits on charts, clickable project months, renovation bonus on the Taxes page, developer sign-in on the phone lock page.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r70/money-manager-r70.zip",
+      "size": 9902435,
+      "sha256": "f9e8f9520273826d85a279262802ab6ef9714fb6e38afa456d52e43673c20dcf",
+      "published_at": "2026-12-10T23:29:58+00:00",
+      "release_id": 477459263,
+      "source_filename": "release-2.1.96.zip",
+      "version": "2.1.96",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r70/manifest-r70.json",
+        "sha256": "bdc957bcf6c4b386613e7ad1f89013391c03248ba54c83f94d604bbfcc7d5e00",
+        "size": 241421,
+        "files": 862,
+        "pack_size": 878426
+      }
+    },
     {
       "seq": 69,
       "title": "Project types with condominium instalments, and fixes, version 2.1.91",
@@ -696,5 +715,5 @@
       }
     }
   ],
-  "signature": "l3AEVdveBmnHxLJMECCsF69JK9npPiTxnQDGqUklFkZlPA5eV2Vz6l2uJMvHQmstSOWkcMYguycZqPsltEiZDA=="
+  "signature": "zg+wIUScW3++7WXTbOQ3TE2GTBSXIXu42dRQ1ng79oQqO+/d+yvYG0ODx/1y6uPRPFfXAm49IQ5kWxXde9FPAg=="
 }
