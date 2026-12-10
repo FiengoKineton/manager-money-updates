@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-09T19:44:44+00:00",
+  "signed_at": "2026-12-10T06:54:01+00:00",
   "beta": [
+    {
+      "seq": 67,
+      "title": "Plan ahead: everyday spending, every payment in a popup; inflation, version 2.1.76",
+      "summary": "The plan adds an estimate of everyday spending (can be switched off), counts open card purchases, unbooked and future-dated logs, and each period opens a popup with every payment and a chart; Investments, Mortgages and Gold show figures in today's money.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r67/money-manager-r67.zip",
+      "size": 9510429,
+      "sha256": "066118f7bfc893e5c2b759abb63aa0a831c0736f7627165b2e32ca270a8553a4",
+      "published_at": "2026-12-10T06:53:57+00:00",
+      "release_id": 476278075,
+      "source_filename": "release-2.1.76.zip",
+      "version": "2.1.76",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r67/manifest-r67.json",
+        "sha256": "e6d57c15f6a6bb3c9995b7e9516c5f3325ec1de32a8d68e8f668a7bb3faf8bfa",
+        "size": 214780,
+        "files": 811,
+        "pack_size": 487679
+      }
+    },
     {
       "seq": 66,
       "title": "Plan ahead counts salary advances; Analysis in tabs, version 2.1.75",
@@ -639,5 +658,5 @@
       }
     }
   ],
-  "signature": "PqjULcdjIRnwuZliKMdPpr4vr6YXMXBdHNzYtQpoxWaeD155V7hruqwOZlCjrOUaPJeawCn8STc1hV6X9FJ2CA=="
+  "signature": "Xc50NRY+XSi3VcvPxKQ1txDr21ockVJyUejjRVUkBvMETbN6DvDiBl+QTtavYmMGPh4JmjhhguKgSxWOptYnCA=="
 }
