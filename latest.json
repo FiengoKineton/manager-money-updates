@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-10T06:54:01+00:00",
+  "signed_at": "2026-12-10T13:27:41+00:00",
   "beta": [
+    {
+      "seq": 68,
+      "title": "Memories written as text, no doubles, version 2.1.86",
+      "summary": "Many old trips can be written as a list, one per line; trips already saved are marked and not added again.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r68/money-manager-r68.zip",
+      "size": 9706712,
+      "sha256": "c50d8101e0d2c89f1bc01e05a35c9b3a4c3cb625bef73736ecb0143a8f4a5256",
+      "published_at": "2026-12-10T13:27:38+00:00",
+      "release_id": 476711374,
+      "source_filename": "release-2.1.86.zip",
+      "version": "2.1.86",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r68/manifest-r68.json",
+        "sha256": "e468e235f7efe2e46e57ab6eb9fe6f6431273ede053e6e2ddb758f0b33a0ca5a",
+        "size": 223976,
+        "files": 821,
+        "pack_size": 928410
+      }
+    },
     {
       "seq": 67,
       "title": "Plan ahead: everyday spending, every payment in a popup; inflation, version 2.1.76",
@@ -658,5 +677,5 @@
       }
     }
   ],
-  "signature": "Xc50NRY+XSi3VcvPxKQ1txDr21ockVJyUejjRVUkBvMETbN6DvDiBl+QTtavYmMGPh4JmjhhguKgSxWOptYnCA=="
+  "signature": "svZUCHgtE6VU1h1LCTtgQJmRASw41MEc/7maYrSdnde4P14byT6ghl7otTQAeyF1tP/6BBt6RpNaiJdsXDe5Dw=="
 }
