@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-10T23:30:01+00:00",
+  "signed_at": "2026-12-11T11:00:58+00:00",
   "beta": [
+    {
+      "seq": 71,
+      "title": "Pay another amount, payslips on every salary, ready notifications and app windows, version 2.1.99",
+      "summary": "Pay or receive a different amount from Pending in one go. Salaries show their payslip. Long work goes on while you use other pages and tells you when it is ready. Apps dragged out of the control centre open as their own window.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r71/money-manager-r71.zip",
+      "size": 10695998,
+      "sha256": "c98f5627998c70091ee55115123bab49b89b10f16fb1a20416631d0f54e34ed2",
+      "published_at": "2026-12-11T11:00:54+00:00",
+      "release_id": 478046260,
+      "source_filename": "release-2.1.99.zip",
+      "version": "2.1.99",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r71/manifest-r71.json",
+        "sha256": "a0a674725b9b62e6a01f0c2523fdf602b1eb349b99f56bb583456cf253b54cdd",
+        "size": 255081,
+        "files": 931,
+        "pack_size": 1475883
+      }
+    },
     {
       "seq": 70,
       "title": "Apps in the control centre, version 2.1.96",
@@ -715,5 +734,5 @@
       }
     }
   ],
-  "signature": "zg+wIUScW3++7WXTbOQ3TE2GTBSXIXu42dRQ1ng79oQqO+/d+yvYG0ODx/1y6uPRPFfXAm49IQ5kWxXde9FPAg=="
+  "signature": "RBivMY+lQnnYLR7pi1OV/jehLB7rC6VY8Zoc3qT625TemEO5ZKXy+wrvDgYq/MR+n3f/1gxJkgYwTixszX2DBA=="
 }
