@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-11T11:00:58+00:00",
+  "signed_at": "2026-12-12T22:37:16+00:00",
   "beta": [
+    {
+      "seq": 72,
+      "title": "Gambling stake and winnings in full, version 2.1.104",
+      "summary": "With your own money the stake and the final amount are booked in full.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r72/money-manager-r72.zip",
+      "size": 10766177,
+      "sha256": "1a34ec4d31104c0d415e676ecf9186a6e39d78eead2436568781f9d2349b3c6f",
+      "published_at": "2026-12-12T22:37:09+00:00",
+      "release_id": 479895099,
+      "source_filename": "release-2.1.104.zip",
+      "version": "2.1.104",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r72/manifest-r72.json",
+        "sha256": "49e654c521b3166c37afca51147340e9ff5170b29db6ef83e1354bc29d16dfaf",
+        "size": 257164,
+        "files": 937,
+        "pack_size": 570494
+      }
+    },
     {
       "seq": 71,
       "title": "Pay another amount, payslips on every salary, ready notifications and app windows, version 2.1.99",
@@ -734,5 +753,5 @@
       }
     }
   ],
-  "signature": "RBivMY+lQnnYLR7pi1OV/jehLB7rC6VY8Zoc3qT625TemEO5ZKXy+wrvDgYq/MR+n3f/1gxJkgYwTixszX2DBA=="
+  "signature": "wPzC8wt05hxekRoOaFYYncF4tQhRtLY+XBc93suuCclH6UE1DqyHCKzzP/OzMYDKUL3ftHunEwMoVI/sgybXAQ=="
 }
