@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-14T12:28:37+00:00",
+  "signed_at": "2026-12-14T16:14:25+00:00",
   "beta": [
+    {
+      "seq": 74,
+      "title": "The salary account comes first",
+      "summary": "In Plan ahead the account your salary lands on is the clear line and the advance is measured on it; payslip chart details open in a pop-up; the condominium Info keeps only information.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r74/money-manager-r74.zip",
+      "size": 10900660,
+      "sha256": "13d6aedb8ac375c8944421c145e507513af497bd95418b21c09e7eba6198ff00",
+      "published_at": "2026-12-14T16:14:20+00:00",
+      "release_id": 481930208,
+      "source_filename": "release-2.1.112.zip",
+      "version": "2.1.112",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r74/manifest-r74.json",
+        "sha256": "1659815985b6d347fd04cfc0941faf67661cef735bb970a7ec029e521910605a",
+        "size": 267429,
+        "files": 946,
+        "pack_size": 708554
+      }
+    },
     {
       "seq": 73,
       "title": "Money really free, tickets as a deck",
@@ -772,5 +791,5 @@
       }
     }
   ],
-  "signature": "a97cpNcx3S3Wh9lE7aLZzHxJH+JPGIok5JPUw7jWhhgDDYTUonPNbJByOG/0Cr7L0sJffv/gzx7Y+3DGpV70Cg=="
+  "signature": "0fKzZN3NmTMtdC/kJ1a17HbejCW7KOGgI/Vx7H38HWyQsgOk3cbYO2fdZNS/hscI1poqMSey6U9DCrr6I+HPAw=="
 }
