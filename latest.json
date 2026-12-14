@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-12T22:37:16+00:00",
+  "signed_at": "2026-12-14T12:28:37+00:00",
   "beta": [
+    {
+      "seq": 73,
+      "title": "Money really free, tickets as a deck",
+      "summary": "Plan ahead shows what of today's money is really free until payday and what is still coming in; travel tickets stack like a deck and can be paid all together.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r73/money-manager-r73.zip",
+      "size": 10844600,
+      "sha256": "4b9ddcbdaae4427c742bf88c77739f8b72e3a043f3ac715dc861f9a40f518016",
+      "published_at": "2026-12-14T12:28:32+00:00",
+      "release_id": 481608453,
+      "source_filename": "release-2.1.108.zip",
+      "version": "2.1.108",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r73/manifest-r73.json",
+        "sha256": "066e867c8e92c467da5b0d3605f43818d2a0577c669b32036f4796ff06ad3586",
+        "size": 263039,
+        "files": 941,
+        "pack_size": 808038
+      }
+    },
     {
       "seq": 72,
       "title": "Gambling stake and winnings in full, version 2.1.104",
@@ -753,5 +772,5 @@
       }
     }
   ],
-  "signature": "wPzC8wt05hxekRoOaFYYncF4tQhRtLY+XBc93suuCclH6UE1DqyHCKzzP/OzMYDKUL3ftHunEwMoVI/sgybXAQ=="
+  "signature": "a97cpNcx3S3Wh9lE7aLZzHxJH+JPGIok5JPUw7jWhhgDDYTUonPNbJByOG/0Cr7L0sJffv/gzx7Y+3DGpV70Cg=="
 }
