@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-14T16:14:25+00:00",
+  "signed_at": "2026-12-14T19:21:40+00:00",
   "beta": [
+    {
+      "seq": 75,
+      "title": "Restarting a subscription pays it, version 2.1.113",
+      "summary": "Starting a subscription again now records the payment of its price on the restart day, then its recurring rule renews it from the next month, with the reminder before it renews.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r75/money-manager-r75.zip",
+      "size": 10902544,
+      "sha256": "eab35c679e4e272c3eca98c9503ff0fce7415fd62bd58125a745312f8e22debb",
+      "published_at": "2026-12-14T19:21:37+00:00",
+      "release_id": 482173976,
+      "source_filename": "release-2.1.113.zip",
+      "version": "2.1.113",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r75/manifest-r75.json",
+        "sha256": "2d313dbed9f24f5d8d76b25c1bb9f801696ceda1a5050e64731707e08c897ceb",
+        "size": 268034,
+        "files": 946,
+        "pack_size": 534488
+      }
+    },
     {
       "seq": 74,
       "title": "The salary account comes first",
@@ -791,5 +810,5 @@
       }
     }
   ],
-  "signature": "0fKzZN3NmTMtdC/kJ1a17HbejCW7KOGgI/Vx7H38HWyQsgOk3cbYO2fdZNS/hscI1poqMSey6U9DCrr6I+HPAw=="
+  "signature": "lSLYMKiSzdPxwwMYbLyIT7a9IIM1zaUdoVNRyszfcGmgH/HxpfqLTjL+nh8RycKqbVqyCgCjhDNJcA7K9v/+DA=="
 }
