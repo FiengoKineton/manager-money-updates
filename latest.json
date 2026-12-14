@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-14T19:21:40+00:00",
+  "signed_at": "2026-12-14T20:39:16+00:00",
   "beta": [
+    {
+      "seq": 76,
+      "title": "Calculation check, version 2.1.114",
+      "summary": "A new page in Settings → System runs a check that your balances and totals are still computed the same way, and saves a report you can download. Refunds now lower the spending in Analysis, and the year summary counts the money added to a debt.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r76/money-manager-r76.zip",
+      "size": 10937343,
+      "sha256": "3a12be00515863f14fe5379e834cf7c7432face6e643255f5884819bbfc6c6c8",
+      "published_at": "2026-12-14T20:39:13+00:00",
+      "release_id": 482265981,
+      "source_filename": "release-2.1.114.zip",
+      "version": "2.1.114",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r76/manifest-r76.json",
+        "sha256": "d2463bebd0092153a2eeee59468bb79a802a6ef49f830ac45ca7f73a47250a84",
+        "size": 270022,
+        "files": 950,
+        "pack_size": 554620
+      }
+    },
     {
       "seq": 75,
       "title": "Restarting a subscription pays it, version 2.1.113",
@@ -810,5 +829,5 @@
       }
     }
   ],
-  "signature": "lSLYMKiSzdPxwwMYbLyIT7a9IIM1zaUdoVNRyszfcGmgH/HxpfqLTjL+nh8RycKqbVqyCgCjhDNJcA7K9v/+DA=="
+  "signature": "pWjie4VbhKrQJkNXmAYTWGGN6u1gj9DghwTtpeyT48gKnkmUMidLYDvUq0H7eMmTI+Cqi7Tz6z4bP7Es5H+JDQ=="
 }
