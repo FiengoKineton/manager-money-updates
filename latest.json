@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-14T20:39:16+00:00",
+  "signed_at": "2026-12-16T10:56:51+00:00",
   "beta": [
+    {
+      "seq": 77,
+      "title": "Reopen or cancel a payable cleanly, version 2.1.126",
+      "summary": "Changing a paid payable back to Active or to Cancelled can now take back everything its payments made, and editing a payable paid by your company no longer reopens it.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r77/money-manager-r77.zip",
+      "size": 10988834,
+      "sha256": "c35f16105933016227f0eb892f13bd876f2af8a6b78c6a214ad50f8cecb2a643",
+      "published_at": "2026-12-16T10:56:45+00:00",
+      "release_id": 483139610,
+      "source_filename": "release-2.1.126.zip",
+      "version": "2.1.126",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r77/manifest-r77.json",
+        "sha256": "09611e2dc3547a8d4f00336494339cfbc25ff59d48d96392164fb6d110061935",
+        "size": 130821,
+        "files": 970,
+        "pack_size": 1314671
+      }
+    },
     {
       "seq": 76,
       "title": "Calculation check, version 2.1.114",
@@ -829,5 +848,5 @@
       }
     }
   ],
-  "signature": "pWjie4VbhKrQJkNXmAYTWGGN6u1gj9DghwTtpeyT48gKnkmUMidLYDvUq0H7eMmTI+Cqi7Tz6z4bP7Es5H+JDQ=="
+  "signature": "awYjF19laaEJpBzgyluCANiel+Q1sOplhOe+fcFGGE1zAy5RlGY+gEoIYhstC9kbL0YBfncx/X+Ok5a21M3yDA=="
 }
