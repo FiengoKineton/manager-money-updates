@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-16T10:56:51+00:00",
+  "signed_at": "2026-12-17T19:29:00+00:00",
   "beta": [
+    {
+      "seq": 78,
+      "title": "Voucher rest with any card, clearer Groceries",
+      "summary": "The rest of a split voucher bill can be paid with any card and its receipt shows the bill minus each voucher payment; Groceries gets a cellar by kind of drink, clickable charts and its own icon.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r78/money-manager-r78.zip",
+      "size": 11178173,
+      "sha256": "fcf1b7c846b0d39665d3c1098bd2be8813a289524acde0d4a4ef524f78b3a657",
+      "published_at": "2026-12-17T19:28:56+00:00",
+      "release_id": 486911149,
+      "source_filename": "release-2.1.130.zip",
+      "version": "2.1.130",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r78/manifest-r78.json",
+        "sha256": "0122b30b00926049b35b63789f23e14b084cffb1b27a0fce0acff873c09a49b7",
+        "size": 132495,
+        "files": 977,
+        "pack_size": 1044033
+      }
+    },
     {
       "seq": 77,
       "title": "Reopen or cancel a payable cleanly, version 2.1.126",
@@ -848,5 +867,5 @@
       }
     }
   ],
-  "signature": "awYjF19laaEJpBzgyluCANiel+Q1sOplhOe+fcFGGE1zAy5RlGY+gEoIYhstC9kbL0YBfncx/X+Ok5a21M3yDA=="
+  "signature": "cjby6VzBnO2+Yg4FzBFaZIgxftL7kOFHpdVpdMeNDMOgrhcD0E6/60Woq0dsKZHX2Bp64eVMRjKniPeX/iyDAg=="
 }
