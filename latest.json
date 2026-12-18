@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-17T19:29:00+00:00",
+  "signed_at": "2026-12-18T15:06:29+00:00",
   "beta": [
+    {
+      "seq": 79,
+      "title": "Spoken for: only what is really mine before payday",
+      "summary": "Bills and recurring payments a parent or the company pays are no longer counted as going out; payables count only when due before the next salary. Both are listed apart in Spoken for. The Scan a receipt button no longer shows a file box over Print.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r79/money-manager-r79.zip",
+      "size": 11225451,
+      "sha256": "8f9117ab5371413ff3f7f4115ec1e7160297ea241be5f168a7c9ef88d86496f1",
+      "published_at": "2026-12-18T15:06:26+00:00",
+      "release_id": 488064963,
+      "source_filename": "release-2.1.134.zip",
+      "version": "2.1.134",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r79/manifest-r79.json",
+        "sha256": "b5c660aca8e3bf3da4b632df8fc6ab93d032723610a8e4227a5239264eb1175e",
+        "size": 132602,
+        "files": 981,
+        "pack_size": 783561
+      }
+    },
     {
       "seq": 78,
       "title": "Voucher rest with any card, clearer Groceries",
@@ -867,5 +886,5 @@
       }
     }
   ],
-  "signature": "cjby6VzBnO2+Yg4FzBFaZIgxftL7kOFHpdVpdMeNDMOgrhcD0E6/60Woq0dsKZHX2Bp64eVMRjKniPeX/iyDAg=="
+  "signature": "IAmwC+vqAGscrxoytxfd/lKGoS+doMNfHbmV74KZHPfPPgwDF64xBy3m/VC8ujeCOwioD5u5JNPN5lC2VxKxCw=="
 }
