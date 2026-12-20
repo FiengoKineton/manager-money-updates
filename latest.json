@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-18T15:06:29+00:00",
+  "signed_at": "2026-12-20T17:06:37+00:00",
   "beta": [
+    {
+      "seq": 80,
+      "title": "Partial refunds, refunds on the transaction, faster pages",
+      "summary": "Bought items can get part of their price back. Returns, cancellations and partial refunds now show on the linked transaction. New Home button in sub-apps, shorter page transitions, and the investments reading is ready to type.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r80/money-manager-r80.zip",
+      "size": 11230565,
+      "sha256": "046e54b3a7b2d560eb5ed25b078e4fe513fbca59d7cf46146a717821539ea5bb",
+      "published_at": "2026-12-20T17:06:33+00:00",
+      "release_id": 490225363,
+      "source_filename": "release-2.1.135.zip",
+      "version": "2.1.135",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r80/manifest-r80.json",
+        "sha256": "6b4a7e05308436687fd4e945067f6230f66fcc2c6a4eb4934f4bfcd57fc33976",
+        "size": 133180,
+        "files": 981,
+        "pack_size": 722362
+      }
+    },
     {
       "seq": 79,
       "title": "Spoken for: only what is really mine before payday",
@@ -886,5 +905,5 @@
       }
     }
   ],
-  "signature": "IAmwC+vqAGscrxoytxfd/lKGoS+doMNfHbmV74KZHPfPPgwDF64xBy3m/VC8ujeCOwioD5u5JNPN5lC2VxKxCw=="
+  "signature": "DPyUnORE29cnL8IOflRvDR/Vxfibf4W7VeyJTpe9nKs7x7A6DMM8TZeEHbx31KXMOv+7cfXFBJ/JF9uQ9O1kBQ=="
 }
