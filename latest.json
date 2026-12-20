@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-20T17:06:37+00:00",
+  "signed_at": "2026-12-20T22:37:48+00:00",
   "beta": [
+    {
+      "seq": 81,
+      "title": "Pay in installments, safer debts, faster pages",
+      "summary": "Buy something in installments from the expense page or the shopping list: the down payment is spent now, the rest becomes a debt with its installments. Debts never plan more installments than they owe, the phone starts on your default card, and a swipe down closes Add.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r81/money-manager-r81.zip",
+      "size": 11244266,
+      "sha256": "a494824ae0f3adc7937a5f100041de0fb9924e969cb5142642f9cdf6cce8cc10",
+      "published_at": "2026-12-20T22:37:45+00:00",
+      "release_id": 490470863,
+      "source_filename": "release-2.1.136.zip",
+      "version": "2.1.136",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r81/manifest-r81.json",
+        "sha256": "d673ceafd4b3de3d72ea5e01edf7612d4eb354f952dc703ad11f736a0c349757",
+        "size": 133642,
+        "files": 983,
+        "pack_size": 786386
+      }
+    },
     {
       "seq": 80,
       "title": "Partial refunds, refunds on the transaction, faster pages",
@@ -905,5 +924,5 @@
       }
     }
   ],
-  "signature": "DPyUnORE29cnL8IOflRvDR/Vxfibf4W7VeyJTpe9nKs7x7A6DMM8TZeEHbx31KXMOv+7cfXFBJ/JF9uQ9O1kBQ=="
+  "signature": "Ke6DRuLSBwnoFzxkv3c1+I55LoHAwgiZgdHynf/kYXNv79VVmHXf1aH6YmT4nVQYhiHeDj8GBN/m+eK3kY7/Cg=="
 }
