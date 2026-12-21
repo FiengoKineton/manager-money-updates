@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-20T22:37:48+00:00",
+  "signed_at": "2026-12-21T11:53:23+00:00",
   "beta": [
+    {
+      "seq": 82,
+      "title": "Clearer file editor",
+      "summary": "The editor of an attached file is clearer, and a new file gets the type that fits the page: an invoice on bills, debts, payables and receivables.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r82/money-manager-r82.zip",
+      "size": 11375988,
+      "sha256": "ea0ba7cc8b3d27e4e2bae15b671ac707beb234b80d6a6199b2b2c8c703bea70b",
+      "published_at": "2026-12-21T11:53:16+00:00",
+      "release_id": 491133961,
+      "source_filename": "release-2.1.138.zip",
+      "version": "2.1.138",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r82/manifest-r82.json",
+        "sha256": "c3a2d1b511973d536342b2ac81ab4db92947f77aaa8d9f5a6575113424b5d456",
+        "size": 134076,
+        "files": 991,
+        "pack_size": 1041235
+      }
+    },
     {
       "seq": 81,
       "title": "Pay in installments, safer debts, faster pages",
@@ -924,5 +943,5 @@
       }
     }
   ],
-  "signature": "Ke6DRuLSBwnoFzxkv3c1+I55LoHAwgiZgdHynf/kYXNv79VVmHXf1aH6YmT4nVQYhiHeDj8GBN/m+eK3kY7/Cg=="
+  "signature": "AjJn9voAvzaIDitaXMGE68hWaVOoJ9QzKg7PHSsD63YfUliLBElaUeGSkPwAlDsl/cVxby2vDgMOiMdshGRWBA=="
 }
