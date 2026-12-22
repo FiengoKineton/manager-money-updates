@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-22T22:38:51+00:00",
+  "signed_at": "2026-12-22T22:56:42+00:00",
   "beta": [
+    {
+      "seq": 84,
+      "title": "Calmer main pages, version 2.1.156",
+      "summary": "On the phone Home puts the balance first, Transactions is the Activity list, and Money owed and Payables show less at once.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r84/money-manager-r84.zip",
+      "size": 11528152,
+      "sha256": "65a91b197ad59b7a067e4bdb173fd68c2aaacf5acce2a30052f621539b705317",
+      "published_at": "2026-12-22T22:56:38+00:00",
+      "release_id": 493681109,
+      "source_filename": "release-2.1.156.zip",
+      "version": "2.1.156",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r84/manifest-r84.json",
+        "sha256": "4d85d1c67539cf64158026662ebde5342d749be68bb9d1a30b52161e39239e5c",
+        "size": 136212,
+        "files": 1003,
+        "pack_size": 584685
+      }
+    },
     {
       "seq": 83,
       "title": "Condominium check on the phone, version 2.1.153",
@@ -962,5 +981,5 @@
       }
     }
   ],
-  "signature": "1w96jDuXTFhcMVZVPE2/a8fB0jdywmD+aww6TuiqisbO6lIet+NmmPbWsl8boQLJrKKzcvIu8kBC4RtFyFqnAA=="
+  "signature": "5RCpm9RBeVrakRyBzOOGTLsS/XcuMBqQIesT7FC7/dxdV9L3kbx7fj+4s5oi2p/iPK37Af4K/KY2P6TwZLQrAA=="
 }
