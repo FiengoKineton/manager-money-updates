@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-21T11:53:23+00:00",
+  "signed_at": "2026-12-22T22:38:51+00:00",
   "beta": [
+    {
+      "seq": 83,
+      "title": "Condominium check on the phone, version 2.1.153",
+      "summary": "On the phone the Condominium check has tabs for the years, the instalments and the anomalies.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r83/money-manager-r83.zip",
+      "size": 11531099,
+      "sha256": "91557fbf4814bae878a9e158614c7b4ff70b2f34b5638b6629ab483959e0417c",
+      "published_at": "2026-12-22T22:38:45+00:00",
+      "release_id": 493650863,
+      "source_filename": "release-2.1.153.zip",
+      "version": "2.1.153",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r83/manifest-r83.json",
+        "sha256": "a5daf59407295c01989a968f3d2f8a945c7a7445fd6dfa66af9476123e607372",
+        "size": 136034,
+        "files": 1001,
+        "pack_size": 1185125
+      }
+    },
     {
       "seq": 82,
       "title": "Clearer file editor",
@@ -943,5 +962,5 @@
       }
     }
   ],
-  "signature": "AjJn9voAvzaIDitaXMGE68hWaVOoJ9QzKg7PHSsD63YfUliLBElaUeGSkPwAlDsl/cVxby2vDgMOiMdshGRWBA=="
+  "signature": "1w96jDuXTFhcMVZVPE2/a8fB0jdywmD+aww6TuiqisbO6lIet+NmmPbWsl8boQLJrKKzcvIu8kBC4RtFyFqnAA=="
 }
