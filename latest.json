@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-22T22:56:42+00:00",
+  "signed_at": "2026-12-23T01:04:06+00:00",
   "beta": [
+    {
+      "seq": 85,
+      "title": "Every option on the phone, version 2.1.157",
+      "summary": "Add on the phone has Advanced below the quick part, with every option of the computer, and the tiles move by holding and dragging them.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r85/money-manager-r85.zip",
+      "size": 11535661,
+      "sha256": "887623f4815183bbc318f97af29c998e13a3fc7a44c33ee599de1bb2f48a3865",
+      "published_at": "2026-12-23T01:04:03+00:00",
+      "release_id": 493830797,
+      "source_filename": "release-2.1.157.zip",
+      "version": "2.1.157",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r85/manifest-r85.json",
+        "sha256": "4dc90ce68f507d109ced8d402f111037df7f0c855941c71b5131c38dd85468f9",
+        "size": 136822,
+        "files": 1004,
+        "pack_size": 484846
+      }
+    },
     {
       "seq": 84,
       "title": "Calmer main pages, version 2.1.156",
@@ -960,26 +979,7 @@
         "files": 798,
         "pack_size": 533400
       }
-    },
-    {
-      "seq": 60,
-      "title": "Publishing survives a slow connection, version 2.1.49",
-      "summary": "Uploading a release waits longer on a slow connection, and a release left half made by a time-out is picked up by publishing again with the same number.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r60/money-manager-r60.zip",
-      "size": 9354867,
-      "sha256": "12082b532ae49a0c5176d56aeb7bfedf085c18cd35a06fb74b2034350c963e93",
-      "published_at": "2026-12-03T20:06:07+00:00",
-      "release_id": 467579120,
-      "source_filename": "release-2.1.49.zip",
-      "version": "2.1.49",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r60/manifest-r60.json",
-        "sha256": "b2c4fb162dcf10a43843cf66c9d7d9e941ded01c8f3d61561fcb31e9967b6396",
-        "size": 189900,
-        "files": 795,
-        "pack_size": 429523
-      }
     }
   ],
-  "signature": "5RCpm9RBeVrakRyBzOOGTLsS/XcuMBqQIesT7FC7/dxdV9L3kbx7fj+4s5oi2p/iPK37Af4K/KY2P6TwZLQrAA=="
+  "signature": "FdvLjYTzoKHAa6amTH7r3IxtrmSVdxv4R4p0iHsk2WJxetXvMNivI/dzpZKnwRCnfyHQ9iz8vf4XG9qQEYx0Ag=="
 }
