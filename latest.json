@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-23T01:04:06+00:00",
+  "signed_at": "2026-12-23T20:53:57+00:00",
   "beta": [
+    {
+      "seq": 86,
+      "title": "Pay by month end and the trip plan, version 2.1.158",
+      "summary": "A subscription can be paid by the end of its month, a trip's plan downloads as PDF or HTML with photo and map, and editing on the phone is simpler.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r86/money-manager-r86.zip",
+      "size": 11559782,
+      "sha256": "5468da463fece022f7db63b77a9664b090ee35fce9c48917cc67fa1c22d03610",
+      "published_at": "2026-12-23T20:53:53+00:00",
+      "release_id": 495218322,
+      "source_filename": "release-2.1.158.zip",
+      "version": "2.1.158",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r86/manifest-r86.json",
+        "sha256": "21430f8df2114f4e69c96d73552be90fa2da79a27b856e221543d4e81901db1d",
+        "size": 137682,
+        "files": 1009,
+        "pack_size": 554664
+      }
+    },
     {
       "seq": 85,
       "title": "Every option on the phone, version 2.1.157",
@@ -960,26 +979,7 @@
         "files": 802,
         "pack_size": 423906
       }
-    },
-    {
-      "seq": 61,
-      "title": "The key to your data is never overwritten, version 2.1.56",
-      "summary": "If the security file cannot be read for a moment, the app tries again and never replaces it with an empty one.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r61/money-manager-r61.zip",
-      "size": 9388964,
-      "sha256": "12ce9d5853d45f8cd8f0ca2a42097a54cb5a38ab8d6e25c41b8c7c2b4b37de10",
-      "published_at": "2026-12-04T12:03:19+00:00",
-      "release_id": 469105686,
-      "source_filename": "release-2.1.56.zip",
-      "version": "2.1.56",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r61/manifest-r61.json",
-        "sha256": "80660d6400da3134ae7b0ae3e4bc418a7898b637767db611395da7b39c8cf869",
-        "size": 195466,
-        "files": 798,
-        "pack_size": 533400
-      }
     }
   ],
-  "signature": "FdvLjYTzoKHAa6amTH7r3IxtrmSVdxv4R4p0iHsk2WJxetXvMNivI/dzpZKnwRCnfyHQ9iz8vf4XG9qQEYx0Ag=="
+  "signature": "XEBQ5WPrJX4usNP/YDMQPmHmRyo+DKL5Agbo6f+XWdOGF6KfWEmzCVpVXcDy0M8Esul/mUB03U+Ty43EyugBBQ=="
 }
