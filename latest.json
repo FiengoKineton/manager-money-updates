@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-23T20:53:57+00:00",
+  "signed_at": "2026-12-24T09:08:43+00:00",
   "beta": [
+    {
+      "seq": 87,
+      "title": "Session days change at once, version 2.1.163",
+      "summary": "Tapping a day red or green is saved at once, without reloading the page: the rule window stays where it was.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r87/money-manager-r87.zip",
+      "size": 11595585,
+      "sha256": "f5bcd5bf3be56eaa5003611b8b4a56310e02b01d1e745511fd1968e48a3c35de",
+      "published_at": "2026-12-24T09:08:39+00:00",
+      "release_id": 495868343,
+      "source_filename": "release-2.1.163.zip",
+      "version": "2.1.163",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r87/manifest-r87.json",
+        "sha256": "fc19628b017d8b54d4883b9abad11a373b3990e5773cfe23bc43d6bd9bfa0482",
+        "size": 137572,
+        "files": 1013,
+        "pack_size": 867574
+      }
+    },
     {
       "seq": 86,
       "title": "Pay by month end and the trip plan, version 2.1.158",
@@ -960,26 +979,7 @@
         "files": 806,
         "pack_size": 467129
       }
-    },
-    {
-      "seq": 62,
-      "title": "Shopping list: a real PDF and 'Save it for later', version 2.1.58",
-      "summary": "The shopping list downloads as a PDF made by the app, with text you can copy and links you can click; items can be saved for later, out of the totals, and put back in their group.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r62/money-manager-r62.zip",
-      "size": 9406689,
-      "sha256": "95b582beca66c37892b5eab262d428fbd8c8f73d7634885f2f1a212c97e342fc",
-      "published_at": "2026-12-04T21:02:47+00:00",
-      "release_id": 469713402,
-      "source_filename": "release-2.1.58.zip",
-      "version": "2.1.58",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r62/manifest-r62.json",
-        "sha256": "8c00f7e67b02b7fdcba633dd9c8867c7daa62ad5ebcb1366d35f2e5a9b41a39b",
-        "size": 197942,
-        "files": 802,
-        "pack_size": 423906
-      }
     }
   ],
-  "signature": "XEBQ5WPrJX4usNP/YDMQPmHmRyo+DKL5Agbo6f+XWdOGF6KfWEmzCVpVXcDy0M8Esul/mUB03U+Ty43EyugBBQ=="
+  "signature": "pkZ1z4qtPwbjma4m20ihjXWXfmmZ2zjlsXABA++CGFKaaIBhggkZBFl9eI4mGsYRZBEn1qbV34KX4YBz8fckDQ=="
 }
