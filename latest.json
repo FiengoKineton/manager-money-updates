@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-26T13:29:51+00:00",
+  "signed_at": "2026-12-26T20:00:57+00:00",
   "beta": [
+    {
+      "seq": 89,
+      "title": "Pages open at once with the last values, version 2.1.166",
+      "summary": "Every page opens at once with the values of your last visit, marked as such, and updates by itself when the new ones are ready.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r89/money-manager-r89.zip",
+      "size": 11643712,
+      "sha256": "69816ef948ccdcfd565dd5b3ed9cc07284164c0faebebafd7ab5c3411f590402",
+      "published_at": "2026-12-26T20:00:54+00:00",
+      "release_id": 498805271,
+      "source_filename": "release-2.1.166.zip",
+      "version": "2.1.166",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r89/manifest-r89.json",
+        "sha256": "307efdee645ae1237c999a116eacceeb4bb8321ad45adf031f0ffe8d9a6b71f1",
+        "size": 139101,
+        "files": 1017,
+        "pack_size": 472895
+      }
+    },
     {
       "seq": 88,
       "title": "Passes: found better, used by hand, on the edit page, version 2.1.165",
@@ -960,26 +979,7 @@
         "files": 808,
         "pack_size": 523885
       }
-    },
-    {
-      "seq": 64,
-      "title": "Git sync settings stay on each computer, version 2.1.67",
-      "summary": "The Git sync settings and log were kept inside the repository, so they would be copied to the other devices and clash at every sync: now each computer keeps its own, outside the repository.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r64/money-manager-r64.zip",
-      "size": 9463027,
-      "sha256": "9a1ce114693ccf94890363a2a4bcc16d9cb33aea1023ef1706019b3d99210720",
-      "published_at": "2026-12-07T17:40:25+00:00",
-      "release_id": 472673001,
-      "source_filename": "release-2.1.67.zip",
-      "version": "2.1.67",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r64/manifest-r64.json",
-        "sha256": "57c492f7c4b3a114eddf73724d07819715f1875cf1f355be83ac8463427a8aba",
-        "size": 207842,
-        "files": 807,
-        "pack_size": 551101
-      }
     }
   ],
-  "signature": "F+uzr903nWztylMiWBlPg4cp4Oj3Zz0DoH6u2NAtWiFCLYOY0uH2oW6xiV8NhBB+PR7dYBxj8rB6vSWA93hFCQ=="
+  "signature": "mzViUZnjy6XSmV5hJDeH6Du7/FLzohe9aG+e/K+RvqtEdeeNV8nOjIVhdAObPIIf5/+kstjIxp9T5n58pbHDAg=="
 }
