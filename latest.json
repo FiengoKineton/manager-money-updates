@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-26T20:00:57+00:00",
+  "signed_at": "2026-12-27T18:56:46+00:00",
   "beta": [
+    {
+      "seq": 90,
+      "title": "Points cards, version 2.1.167",
+      "summary": "Cards that collect points in any shop: each expense asks the points, grocery receipts read them, you can pay an item with points, warranties show the card, and every link shows on the transaction.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r90/money-manager-r90.zip",
+      "size": 11663593,
+      "sha256": "0dd9c217cd2abec5a6217cfe0ac08ffae7e95f84fa5f600a4574796ec0615f50",
+      "published_at": "2026-12-27T18:56:42+00:00",
+      "release_id": 499895628,
+      "source_filename": "release-2.1.167.zip",
+      "version": "2.1.167",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r90/manifest-r90.json",
+        "sha256": "83e3cf73e8fd26139673d5e87cf767f916643d2ed4f17b009a0d6dab7a47d551",
+        "size": 141238,
+        "files": 1019,
+        "pack_size": 819691
+      }
+    },
     {
       "seq": 89,
       "title": "Pages open at once with the last values, version 2.1.166",
@@ -960,26 +979,7 @@
         "files": 810,
         "pack_size": 642817
       }
-    },
-    {
-      "seq": 65,
-      "title": "Update records on each computer, one bar chart style, version 2.1.68",
-      "summary": "The records of installed updates and of the last automatic backup stay on each computer, so Git sync no longer commits them at every close; Bills, Savings goals, Pending, Transfers, Accounts, Investments, Meal vouchers and the weekday chart use the new bar charts.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r65/money-manager-r65.zip",
-      "size": 9482865,
-      "sha256": "3549bd03cbafb0e6299da2cfa58349a45b629aeb0eca6da4ead6bde571e0b077",
-      "published_at": "2026-12-07T20:41:19+00:00",
-      "release_id": 472862815,
-      "source_filename": "release-2.1.68.zip",
-      "version": "2.1.68",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r65/manifest-r65.json",
-        "sha256": "0a47ee549d412130fcaf6e23d67b580043e69be431e0653c2be88e5f260cc1b2",
-        "size": 209084,
-        "files": 808,
-        "pack_size": 523885
-      }
     }
   ],
-  "signature": "mzViUZnjy6XSmV5hJDeH6Du7/FLzohe9aG+e/K+RvqtEdeeNV8nOjIVhdAObPIIf5/+kstjIxp9T5n58pbHDAg=="
+  "signature": "VJowNHz1VlGLZRFCVoxJZzKMcm1ivihzA75ZcEOQtSA9hsV6u2u7XDAp17TK/qx8/WXiVMoLflVTll3FWkLZBg=="
 }
