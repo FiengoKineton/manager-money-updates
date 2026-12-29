@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-28T11:28:39+00:00",
+  "signed_at": "2026-12-29T19:41:23+00:00",
   "beta": [
+    {
+      "seq": 92,
+      "title": "Top-up charge on transfers, and transfers on the phone",
+      "summary": "A prepaid card's bank charge can now be added also to internal transfers into it, from the day you turn it on (button on the card; new cards have it on). Older movements are never charged. Internal transfers are now listed in the phone Activity too.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r92/money-manager-r92.zip",
+      "size": 11704847,
+      "sha256": "809fa7acc4b9afea348a74c9afec745ae54c6e18d47935b7dce2973c6b1ab367",
+      "published_at": "2026-12-29T19:41:18+00:00",
+      "release_id": 502927375,
+      "source_filename": "release-2.1.172.zip",
+      "version": "2.1.172",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r92/manifest-r92.json",
+        "sha256": "a06f776cb06112609ad6279946c0d2497a863d27c2ab86d24dc74805f7ecff21",
+        "size": 148090,
+        "files": 1028,
+        "pack_size": 732537
+      }
+    },
     {
       "seq": 91,
       "title": "A guide on every page",
@@ -960,26 +979,7 @@
         "files": 821,
         "pack_size": 928410
       }
-    },
-    {
-      "seq": 67,
-      "title": "Plan ahead: everyday spending, every payment in a popup; inflation, version 2.1.76",
-      "summary": "The plan adds an estimate of everyday spending (can be switched off), counts open card purchases, unbooked and future-dated logs, and each period opens a popup with every payment and a chart; Investments, Mortgages and Gold show figures in today's money.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r67/money-manager-r67.zip",
-      "size": 9510429,
-      "sha256": "066118f7bfc893e5c2b759abb63aa0a831c0736f7627165b2e32ca270a8553a4",
-      "published_at": "2026-12-10T06:53:57+00:00",
-      "release_id": 476278075,
-      "source_filename": "release-2.1.76.zip",
-      "version": "2.1.76",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r67/manifest-r67.json",
-        "sha256": "e6d57c15f6a6bb3c9995b7e9516c5f3325ec1de32a8d68e8f668a7bb3faf8bfa",
-        "size": 214780,
-        "files": 811,
-        "pack_size": 487679
-      }
     }
   ],
-  "signature": "LlTuCygGugMCu2qnkfdut4ddcGKlmImnnBvZlbVErk6lSAoqXlyjV/tquVRGxwrgsf+Qp3zCTxwqC5jc4q8NCQ=="
+  "signature": "ll81ipqID81ESWqSSkSjXPcsR7egYE67J27Nc7lXJzzMgbOGZqcRI1FpaXHZijpOD7HbnjvyTV0hSTiIKpm4CQ=="
 }
