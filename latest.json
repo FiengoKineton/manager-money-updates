@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-30T21:51:24+00:00",
+  "signed_at": "2026-12-30T22:20:20+00:00",
   "beta": [
+    {
+      "seq": 94,
+      "title": "A currency menu you can see on the phone",
+      "summary": "Phone Add now has a visible Currency menu under the amount: during a trip it starts on the local currency and you can switch it with one tap.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r94/money-manager-r94.zip",
+      "size": 11720372,
+      "sha256": "27b9de275ec3eb9e5634c6e6fcec5dbfca3294544adf5ff93383bd725977e571",
+      "published_at": "2026-12-30T22:20:16+00:00",
+      "release_id": 504586729,
+      "source_filename": "release-2.1.174.zip",
+      "version": "2.1.174",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r94/manifest-r94.json",
+        "sha256": "5949e26a3fcf76b4495d68c2a4e37e294ea23a5297343d8a20c01645ca3290e7",
+        "size": 149641,
+        "files": 1030,
+        "pack_size": 475108
+      }
+    },
     {
       "seq": 93,
       "title": "Trip currency and the bank's exchange rate",
@@ -960,26 +979,7 @@
         "files": 862,
         "pack_size": 878426
       }
-    },
-    {
-      "seq": 69,
-      "title": "Project types with condominium instalments, and fixes, version 2.1.91",
-      "summary": "Projects get a type: renovation (tax bonus, margin), condominium (yearly budget in instalments, final account and balance), event and moving. The meal voucher account charts show the vouchers credited, the phone form can mark a company refund, and Plan ahead counts project instalments.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r69/money-manager-r69.zip",
-      "size": 9841374,
-      "sha256": "5629f12b2521147560e3ca3ade34dd46b2fca7e644c36e56294c9f58581ba82b",
-      "published_at": "2026-12-10T18:08:18+00:00",
-      "release_id": 477090531,
-      "source_filename": "release-2.1.91.zip",
-      "version": "2.1.91",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r69/manifest-r69.json",
-        "sha256": "689492d483a3ad9421acc391babfcdcc7aa90f3e65596c3cf91f4f36aae68690",
-        "size": 232789,
-        "files": 837,
-        "pack_size": 926556
-      }
     }
   ],
-  "signature": "jXOGrBd2O4isAYSz2jXRrFMEVi/5qciazXwmkdGwpp2ePcvTVGT9XD9fDt/GtoFd5JzYZe/WW+YPBpV+SHkIDw=="
+  "signature": "0ZtsjYvWLGQmHQcsVDA+xW5pu0RLTKHMaoO3IxZM+IYFezhnMPsfWDB2rYJRjsUiOpWWUzMN4KLgMK3jlbsrAg=="
 }
