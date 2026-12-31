@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-30T22:20:20+00:00",
+  "signed_at": "2026-12-31T12:10:37+00:00",
   "beta": [
+    {
+      "seq": 95,
+      "title": "Pages ready before the click, trip links, version 2.1.177",
+      "summary": "On the computer a page opens while the pointer rests on its link, and an expense made on a trip shows that trip.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r95/money-manager-r95.zip",
+      "size": 11738055,
+      "sha256": "761cbaa10c5112fbea7d472170d7835c99787c96b3273dcaa97c8cda34082c28",
+      "published_at": "2026-12-31T12:10:31+00:00",
+      "release_id": 505317714,
+      "source_filename": "release-2.1.177.zip",
+      "version": "2.1.177",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r95/manifest-r95.json",
+        "sha256": "5fb31ec25570a8c14468116cea739f525b49a24762d69fbaa64ad131426c1877",
+        "size": 152486,
+        "files": 1032,
+        "pack_size": 696630
+      }
+    },
     {
       "seq": 94,
       "title": "A currency menu you can see on the phone",
@@ -960,26 +979,7 @@
         "files": 931,
         "pack_size": 1475883
       }
-    },
-    {
-      "seq": 70,
-      "title": "Apps in the control centre, version 2.1.96",
-      "summary": "Sub-apps one click away, full voucher credits on charts, clickable project months, renovation bonus on the Taxes page, developer sign-in on the phone lock page.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r70/money-manager-r70.zip",
-      "size": 9902435,
-      "sha256": "f9e8f9520273826d85a279262802ab6ef9714fb6e38afa456d52e43673c20dcf",
-      "published_at": "2026-12-10T23:29:58+00:00",
-      "release_id": 477459263,
-      "source_filename": "release-2.1.96.zip",
-      "version": "2.1.96",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r70/manifest-r70.json",
-        "sha256": "bdc957bcf6c4b386613e7ad1f89013391c03248ba54c83f94d604bbfcc7d5e00",
-        "size": 241421,
-        "files": 862,
-        "pack_size": 878426
-      }
     }
   ],
-  "signature": "0ZtsjYvWLGQmHQcsVDA+xW5pu0RLTKHMaoO3IxZM+IYFezhnMPsfWDB2rYJRjsUiOpWWUzMN4KLgMK3jlbsrAg=="
+  "signature": "TUPJitEnwBRLBe5BI06tbDO37w2RTPfIzolCxHe9/i4SL5Bp2ZQCrJ1nOl94iahRCculak+IS8pPQ5PRbjQvAg=="
 }
