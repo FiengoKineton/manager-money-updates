@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2026-12-31T12:10:37+00:00",
+  "signed_at": "2027-01-01T23:39:25+00:00",
   "beta": [
+    {
+      "seq": 96,
+      "title": "Page times, version 2.1.179",
+      "summary": "A new page in Settings records how long each page takes to open, from the sign-in to the sign-out.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r96/money-manager-r96.zip",
+      "size": 11783000,
+      "sha256": "d57c20b4fa453946074b1812d189b9f15de929964a17f4bde7001cc3b60de34e",
+      "published_at": "2027-01-01T23:39:21+00:00",
+      "release_id": 507030613,
+      "source_filename": "release-2.1.179.zip",
+      "version": "2.1.179",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r96/manifest-r96.json",
+        "sha256": "59fcb22b1645229ef38302320f4921fa2e98dd92ff342b8ef83a83144195cac2",
+        "size": 154385,
+        "files": 1039,
+        "pack_size": 629822
+      }
+    },
     {
       "seq": 95,
       "title": "Pages ready before the click, trip links, version 2.1.177",
@@ -960,26 +979,7 @@
         "files": 937,
         "pack_size": 570494
       }
-    },
-    {
-      "seq": 71,
-      "title": "Pay another amount, payslips on every salary, ready notifications and app windows, version 2.1.99",
-      "summary": "Pay or receive a different amount from Pending in one go. Salaries show their payslip. Long work goes on while you use other pages and tells you when it is ready. Apps dragged out of the control centre open as their own window.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r71/money-manager-r71.zip",
-      "size": 10695998,
-      "sha256": "c98f5627998c70091ee55115123bab49b89b10f16fb1a20416631d0f54e34ed2",
-      "published_at": "2026-12-11T11:00:54+00:00",
-      "release_id": 478046260,
-      "source_filename": "release-2.1.99.zip",
-      "version": "2.1.99",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r71/manifest-r71.json",
-        "sha256": "a0a674725b9b62e6a01f0c2523fdf602b1eb349b99f56bb583456cf253b54cdd",
-        "size": 255081,
-        "files": 931,
-        "pack_size": 1475883
-      }
     }
   ],
-  "signature": "TUPJitEnwBRLBe5BI06tbDO37w2RTPfIzolCxHe9/i4SL5Bp2ZQCrJ1nOl94iahRCculak+IS8pPQ5PRbjQvAg=="
+  "signature": "f0Ow6GRObAXtzKcOwrLXbYYUNRLI5gM8oWDt/Fvp9s50n37cFbvdkaJANiqD9mS1GUkvglZx3NbdwpfUOAJFDQ=="
 }
