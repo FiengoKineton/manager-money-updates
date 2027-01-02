@@ -503,8 +503,27 @@
   ],
   "format": 1,
   "repo": "FiengoKineton/manager-money-updates",
-  "signed_at": "2027-01-01T23:39:25+00:00",
+  "signed_at": "2027-01-02T00:20:16+00:00",
   "beta": [
+    {
+      "seq": 97,
+      "title": "Bills at zero, version 2.1.180",
+      "summary": "A cancelled bill no longer waits to be paid, the chosen time window is the same everywhere, and some slow work is gone.",
+      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r97/money-manager-r97.zip",
+      "size": 11787507,
+      "sha256": "8dd107502a1bacf53260c4348d269eaf0fc9847830e7f394955a3a99f222afd2",
+      "published_at": "2027-01-02T00:20:12+00:00",
+      "release_id": 507060940,
+      "source_filename": "release-2.1.180.zip",
+      "version": "2.1.180",
+      "manifest": {
+        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r97/manifest-r97.json",
+        "sha256": "80508cd7771b0f9b851d3c9c87613517df259cca744dc8e59c5ad8a4e9133297",
+        "size": 155501,
+        "files": 1039,
+        "pack_size": 891394
+      }
+    },
     {
       "seq": 96,
       "title": "Page times, version 2.1.179",
@@ -960,26 +979,7 @@
         "files": 941,
         "pack_size": 808038
       }
-    },
-    {
-      "seq": 72,
-      "title": "Gambling stake and winnings in full, version 2.1.104",
-      "summary": "With your own money the stake and the final amount are booked in full.",
-      "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r72/money-manager-r72.zip",
-      "size": 10766177,
-      "sha256": "1a34ec4d31104c0d415e676ecf9186a6e39d78eead2436568781f9d2349b3c6f",
-      "published_at": "2026-12-12T22:37:09+00:00",
-      "release_id": 479895099,
-      "source_filename": "release-2.1.104.zip",
-      "version": "2.1.104",
-      "manifest": {
-        "url": "https://github.com/FiengoKineton/manager-money-updates/releases/download/r72/manifest-r72.json",
-        "sha256": "49e654c521b3166c37afca51147340e9ff5170b29db6ef83e1354bc29d16dfaf",
-        "size": 257164,
-        "files": 937,
-        "pack_size": 570494
-      }
     }
   ],
-  "signature": "f0Ow6GRObAXtzKcOwrLXbYYUNRLI5gM8oWDt/Fvp9s50n37cFbvdkaJANiqD9mS1GUkvglZx3NbdwpfUOAJFDQ=="
+  "signature": "qndGPUDpsG6hz+OHP94H06Ft9U6jzlzMnIul76zwGeSzrUOnWQBU/n3q1U5eoUQaGm/+F3NF9zNnZyJ1ZLZ0DQ=="
 }
